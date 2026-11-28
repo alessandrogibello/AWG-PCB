@@ -9,4 +9,9 @@
 *.bck
 fp-info-cache
 _autosave-*
-sim/
+sim/*.png
+sim/__pycache__/
+__pycache__/
+*.stl
+*.zip
+gerbers/

@@ -94,7 +94,7 @@
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
 			)
-			(copper_finish "None")
+			(copper_finish "HAL lead-free")
 			(dielectric_constraints no)
 		)
 		(pad_to_mask_clearance 0)
@@ -4947,12 +4947,12 @@
 			(uuid "1bc5f9b8-f357-47cf-a681-691ef5d1ad3f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector.3dshapes/Banana_Jack_1Pin.step"
+		(model "${KIPRJMOD}/3dmodels/banana_jack_red.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 2 2 2)
+				(xyz 1 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -5104,12 +5104,12 @@
 			(uuid "0e133875-0c3c-4cf7-a98c-31d4b51ccb1a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector.3dshapes/Banana_Jack_1Pin.step"
+		(model "${KIPRJMOD}/3dmodels/banana_jack_black.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 2 2 2)
+				(xyz 1 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -6122,7 +6122,7 @@
 			(uuid "a2ea89a7-93a0-4131-8e08-f3044cfc0565")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1812_4532Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9106,6 +9106,17 @@
 			(uuid "5c7b18e1-0cf9-4edb-875a-8b8b4288481e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(locked yes)
@@ -13008,6 +13019,17 @@
 			(uuid "4e95631a-61d1-4629-8af1-9b07c0ad57df")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-28_4.4x9.7mm_P0.65mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(locked yes)
@@ -16025,6 +16047,17 @@
 			(uuid "cc87c38d-9e7f-49fb-a4a4-a9ac603bcc8e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_XP_POWER_JTExxxxDxx_THT.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Inductor_SMD:L_0603_1608Metric"
 		(layer "F.Cu")
@@ -17467,6 +17500,17 @@
 			(uuid "dd4cbcd3-74e7-4e37-8455-6f19b17cb80d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_Coaxial:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal"
 		(locked yes)
@@ -24472,6 +24516,45 @@
 		(net "+3.3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
+		(priority 30064)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 119.78406 86.239163) (xy 119.702026 86.314227) (xy 119.635113 86.360644) (xy 119.521424 86.407164)
+				(xy 119.502975 86.412988) (xy 119.335195 86.472836) (xy 119.447478 86.752522) (xy 119.727164 86.864805)
+				(xy 119.78701 86.697026) (xy 119.810065 86.627975) (xy 119.839123 86.565296) (xy 119.885581 86.498209)
+				(xy 119.960837 86.41594)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 119.791974 86.247077) (xy 119.952923 86.408026) (xy 119.95635 86.416299) (xy 119.953283 86.424196)
+				(xy 119.885584 86.498205) (xy 119.839121 86.565297) (xy 119.810066 86.627973) (xy 119.810061 86.627984)
+				(xy 119.787048 86.696911) (xy 119.78697 86.697137) (xy 119.731251 86.853344) (xy 119.725244 86.859985)
+				(xy 119.7163 86.860433) (xy 119.715872 86.860271) (xy 119.452115 86.754383) (xy 119.445714 86.74812)
+				(xy 119.445616 86.747884) (xy 119.425243 86.697137) (xy 119.339727 86.484124) (xy 119.339825 86.475173)
+				(xy 119.346226 86.46891) (xy 119.34663 86.468756) (xy 119.502823 86.413041) (xy 119.50312 86.412942)
+				(xy 119.521424 86.407164) (xy 119.635113 86.360644) (xy 119.702026 86.314227) (xy 119.775803 86.246717)
+				(xy 119.784219 86.243661)
+			)
+		)
+	)
+	(zone
+		(net "+3.3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
 		(priority 30070)
 		(attr
 			(teardrop
@@ -24551,45 +24634,6 @@
 				(xy 119.115779 87.256338) (xy 119.108025 87.252922) (xy 118.947075 87.091972) (xy 118.943648 87.083699)
 				(xy 118.946713 87.075805) (xy 119.014418 87.00179) (xy 119.060876 86.934705) (xy 119.089934 86.872025)
 				(xy 119.112988 86.802975) (xy 119.168748 86.646653) (xy 119.174755 86.640013) (xy 119.183699 86.639565)
-			)
-		)
-	)
-	(zone
-		(net "+3.3V")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30064)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 119.78406 86.239163) (xy 119.702026 86.314227) (xy 119.635113 86.360644) (xy 119.521424 86.407164)
-				(xy 119.502975 86.412988) (xy 119.335195 86.472836) (xy 119.447478 86.752522) (xy 119.727164 86.864805)
-				(xy 119.78701 86.697026) (xy 119.810065 86.627975) (xy 119.839123 86.565296) (xy 119.885581 86.498209)
-				(xy 119.960837 86.41594)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 119.791974 86.247077) (xy 119.952923 86.408026) (xy 119.95635 86.416299) (xy 119.953283 86.424196)
-				(xy 119.885584 86.498205) (xy 119.839121 86.565297) (xy 119.810066 86.627973) (xy 119.810061 86.627984)
-				(xy 119.787048 86.696911) (xy 119.78697 86.697137) (xy 119.731251 86.853344) (xy 119.725244 86.859985)
-				(xy 119.7163 86.860433) (xy 119.715872 86.860271) (xy 119.452115 86.754383) (xy 119.445714 86.74812)
-				(xy 119.445616 86.747884) (xy 119.425243 86.697137) (xy 119.339727 86.484124) (xy 119.339825 86.475173)
-				(xy 119.346226 86.46891) (xy 119.34663 86.468756) (xy 119.502823 86.413041) (xy 119.50312 86.412942)
-				(xy 119.521424 86.407164) (xy 119.635113 86.360644) (xy 119.702026 86.314227) (xy 119.775803 86.246717)
-				(xy 119.784219 86.243661)
 			)
 		)
 	)

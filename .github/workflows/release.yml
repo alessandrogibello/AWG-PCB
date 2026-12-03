@@ -1,0 +1,31 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fab:
+    runs-on: ubuntu-latest
+    container: kicad/kicad:10.0
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Export fab package
+        run: python3 scripts/export_fab.py "${{ github.ref_name }}" build
+
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/v')
+        with:
+          files: |
+            build/AWG-*-gerbers.zip
+            build/AWG-bom.csv
+            build/AWG-cpl.csv
+            build/AWG-schematic.pdf
+            build/AWG-top.png
+            build/AWG-bottom.png

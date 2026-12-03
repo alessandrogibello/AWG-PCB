@@ -1,0 +1,33 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  kicad:
+    runs-on: ubuntu-latest
+    container: kicad/kicad:10.0
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: ERC & DRC
+        run: |
+          kicad-cli sch erc --severity-error --exit-code-violations -o erc.rpt AWG.kicad_sch
+          kicad-cli pcb drc --severity-error --exit-code-violations -o drc.rpt AWG.kicad_pcb
+
+      - name: Visual diff
+        if: github.event_name == 'pull_request'
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 scripts/visual_diff.py "origin/${{ github.base_ref }}" HEAD build/diff
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kicad-reports
+          path: |
+            erc.rpt
+            drc.rpt
+            build/diff/

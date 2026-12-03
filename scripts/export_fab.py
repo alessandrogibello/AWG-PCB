@@ -37,8 +37,9 @@ def main():
     run(CLI, "sch", "export", "pdf", "-o", out / "AWG-schematic.pdf", SCH)
 
     for side in ("top", "bottom"):
-        run(CLI, "pcb", "render", "--side", side, "--quality", "high",
-            "--width", "1600", "--height", "1200", "-o", out / f"AWG-{side}.png", PCB)
+        run(CLI, "pcb", "render", "--side", side, "--quality", "basic",
+            "--background", "transparent", "--width", "1600", "--height", "1200",
+            "-o", out / f"AWG-{side}.png", PCB)
 
 
 if __name__ == "__main__":

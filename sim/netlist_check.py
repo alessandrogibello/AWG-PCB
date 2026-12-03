@@ -2,13 +2,28 @@
 
 import os
 import re
+import shutil
 import subprocess
+import sys
 import tempfile
-from common import find_kicad_cli
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCH = os.path.join(ROOT, "AWG.kicad_sch")
 PCB = os.path.join(ROOT, "AWG.kicad_pcb")
+
+
+def find_kicad_cli():
+    cli = shutil.which("kicad-cli")
+    if cli:
+        return cli
+    if sys.platform == "win32":
+        for ver in ("10.0", "9.0", "8.0"):
+            p = rf"C:\Program Files\KiCad\{ver}\bin\kicad-cli.exe"
+            if os.path.exists(p):
+                return p
+    return "kicad-cli"
+
+
 KICAD_CLI = find_kicad_cli()
 
 
